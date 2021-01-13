@@ -20,5 +20,8 @@ they went run on diffrent graphs with diffren sizes and details.
 
 ![WhatsApp Image 2021-01-13 at 00 02 44](https://user-images.githubusercontent.com/73218886/104453358-f77f8f00-55ac-11eb-92e8-07f57f9b5842.jpeg)
 
+![WhatsApp Image 2021-01-13 at 00 02 58](https://user-images.githubusercontent.com/73218886/104453455-1d0c9880-55ad-11eb-804e-0bce3e5dee2c.jpeg)
+
+
 
 

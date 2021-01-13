@@ -18,4 +18,7 @@ they went run on diffrent graphs with diffren sizes and details.
 
 ![WhatsApp Image 2021-01-13 at 00 02 17](https://user-images.githubusercontent.com/73218886/104453270-d323b280-55ac-11eb-8cb1-768b7cae04af.jpeg)
 
+![WhatsApp Image 2021-01-13 at 00 02 44](https://user-images.githubusercontent.com/73218886/104453358-f77f8f00-55ac-11eb-92e8-07f57f9b5842.jpeg)
+
+
 

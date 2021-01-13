@@ -23,6 +23,9 @@ they went run on diffrent graphs with diffren sizes and details.
 ![WhatsApp Image 2021-01-13 at 00 02 58](https://user-images.githubusercontent.com/73218886/104453455-1d0c9880-55ad-11eb-804e-0bce3e5dee2c.jpeg)
 
 an example for java runnig : 
+![WhatsApp Image 2021-01-13 at 00 03 23](https://user-images.githubusercontent.com/73218886/104453594-55ac7200-55ad-11eb-894f-a3e2a533e8a3.jpeg)
+
+an example for python running : 
 
 
 

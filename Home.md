@@ -33,9 +33,9 @@ an example for python running :
 the best results we had were in network x , then with no such a big diffrent python gave us better results then java
 
  -for connected components : 
-the best results we had were in network x , then with no such a big diffrent python gave us better results then java
+the best results we had were in network x , then python gave us better results and then java. in small graphs the diffrence wasn't so big but for big graphs the diffrent was more significant.
 
  -for connected component : 
-the best results we had were in network x , then with no such a big diffrent python gave us better results then java
+the best results we had were in python.(comparing only with java, networkx has no such a function)
 
 

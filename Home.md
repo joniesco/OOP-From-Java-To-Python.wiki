@@ -26,6 +26,14 @@ an example for java runnig :
 ![WhatsApp Image 2021-01-13 at 00 03 23](https://user-images.githubusercontent.com/73218886/104453594-55ac7200-55ad-11eb-894f-a3e2a533e8a3.jpeg)
 
 an example for python running : 
+![WhatsApp Image 2021-01-13 at 00 03 24](https://user-images.githubusercontent.com/73218886/104453720-8096c600-55ad-11eb-8a18-dd20faf79b5a.jpeg)
+
+for summary : 
+# for shortest_path funtion : the best results we had were in 
+
+# for connected components : the best results we had were in
+
+# for connected component : the best results we had were in
 
 
 

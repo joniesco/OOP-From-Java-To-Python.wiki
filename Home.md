@@ -8,7 +8,14 @@ in this page we gonne a show the summary  for our results for the comparisons be
 
 -connected_components 
 
-they went run on diffrent graphs with diffren sizes and details.
+they went run on diffrent graphs with diffren sizes and details .
+* Tested on : 
+
+OS: Microsoft Windows 10 home
+RAM Memory: 8GB
+Model: 2013
+Processor: Intel(R) Core(TM) i7-8550U @ 1.80GHz, 1.99 GHz
+
 ![WhatsApp Image 2021-01-13 at 00 01 01](https://user-images.githubusercontent.com/73218886/104452635-f1d57980-55ab-11eb-96bc-6b69b2e3152b.jpeg)
 
 

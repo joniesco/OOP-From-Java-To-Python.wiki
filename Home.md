@@ -13,3 +13,6 @@ they went run on diffrent graphs with diffren sizes and details.
 
 
 ![WhatsApp Image 2021-01-13 at 00 01 32](https://user-images.githubusercontent.com/73218886/104453043-82ac5500-55ac-11eb-8233-1ba63b4b0a5f.jpeg)
+
+![WhatsApp Image 2021-01-13 at 00 01 56](https://user-images.githubusercontent.com/73218886/104453136-a40d4100-55ac-11eb-8199-4e8950e7a736.jpeg)
+

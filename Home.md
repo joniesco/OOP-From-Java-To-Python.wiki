@@ -8,5 +8,5 @@ in this page we gonne a show the summary  for our results for the comparisons be
 
 -connected_components 
 
-then went run on diffrent graphs with diffren sizes and details.
+they went run on diffrent graphs with diffren sizes and details.
 ![WhatsApp Image 2021-01-13 at 00 01 01](https://user-images.githubusercontent.com/73218886/104452635-f1d57980-55ab-11eb-96bc-6b69b2e3152b.jpeg)
